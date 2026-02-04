@@ -1,0 +1,30 @@
+# House Price Prediction using Linear Regression
+
+## Objective
+To predict house prices based on features such as number of rooms,
+area size, and location score using a linear regression model.
+
+## Dataset
+A simple house pricing dataset containing:
+- Rooms
+- Area
+- Location Score
+- Price
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+
+## How to Run
+1. Install required libraries:
+   pip install pandas scikit-learn
+2. Run the program:
+   python model.py
+
+## Output
+- Mean Squared Error of the model
+- Predicted house price for sample input
+
+## Observation
+House price increases with higher area, better location, and more rooms.
